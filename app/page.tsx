@@ -159,12 +159,12 @@ export default function Home() {
                   </div>
                   <div className="flex items-start gap-4">
                       <span className="text-xl">📧</span>
-                      <p className="text-sm font-medium"><strong>Consultas:</strong> <br /> <span className="opacity-80">contacto.idsservicios@gmail.com</span></p>
+                      <p className="text-sm font-medium"><strong>Consultas:</strong> <br /> <span className="opacity-80">contacto@inderis.ar</span></p>
                   </div>
               </div>
           </div>
           <div className="relative z-10 pt-12">
-              <a href="https://api.whatsapp.com/send?phone=5492615539963" className="block w-full bg-green-600 py-5 rounded-2xl text-center font-black uppercase text-xs tracking-[0.2em] hover:bg-green-500 transition-all">WhatsApp Directo</a>
+              <a href="https://api.whatsapp.com/send?phone=5492617219292" className="block w-full bg-green-600 py-5 rounded-2xl text-center font-black uppercase text-xs tracking-[0.2em] hover:bg-green-500 transition-all">WhatsApp Directo</a>
           </div>
       </div>
 
