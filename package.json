@@ -15,7 +15,7 @@
     "lucide-react": "latest"
   },
   "devDependencies": {
-    "typescript": "latest",
+  "typescript": "5.9.3",
     "@types/react": "latest",
     "@types/node": "latest",
     "@types/react-dom": "latest"
